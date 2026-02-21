@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: manipulation-pattern-detector
+  version: 1.0.0
+  display_name: Manipulation Pattern Detector
+  description: Erkennt falsche Dringlichkeit, Autoritaetsgehabe, Angsttrigger und Scheinalternativen in Aussagen Dritter.
+    Liefert Markierung plus neutrale Entschaerfung.
+  repository: https://github.com/philippfrenzel/manipulation-pattern-detector
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+  - manipulation
+  - protection
+  - consumer
+  - nlp
+  - coaching
+spec:
+  skills:
+  - name: manipulation-pattern-detector
+    display_name: Manipulation Pattern Detector
+    description: Erkennt falsche Dringlichkeit, Autoritaetsgehabe, Angsttrigger und Scheinalternativen in Aussagen Dritter.
+      Liefert Markierung plus neutrale Entschaerfung.
+    path: ./skills/SKILL.md
+    tags:
+    - schutz
+    - manipulation
+    - konsument
